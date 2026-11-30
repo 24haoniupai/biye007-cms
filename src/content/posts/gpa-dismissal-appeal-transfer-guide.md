@@ -19,8 +19,6 @@ author: www.biye007.abrdns.com
 featured: false
 draft: false
 ---
-
-
 ### **GPA太低面临学术退学（Academic Dismissal）**是很多北美华裔留学生最焦虑的危机之一。尤其是持F-1签证的学生，一旦学校终止I-20并通知SEVIS，学生身份可能迅速失效，导致必须离境或面临复杂reinstatement申请。
 
 ![](https://biye007-cms.hot0001.workers.dev/assets/gpa-dismissal-banner.png)
@@ -100,3 +98,13 @@ draft: false
 * **Email**：hot0001@yeah.net
 
 我们提供真实案例经验分享与实操指导，帮助你尽快止损、重启学业。
+
+
+
+
+
+### 相关阅读
+
+如果你正面临北美本科无法毕业、学业中断或海外学历认证等问题，可以继续阅读这篇真实经验分享：
+
+[我是如何从北美留学无法毕业的困境走出来的？北美本科肄业与海外学历认证经验分享](/posts/north-america-undergraduate-dropout-credential-experience/)
