@@ -68,3 +68,13 @@ draft: false
 * **Email**：hot0001@yeah.net
 
 希望我的经历能给你一点力量。
+
+
+
+
+
+### 相关阅读
+
+如果你正在经历 GPA 过低、学术警告或学校退学等问题，可以参考这份北美 F-1 留学生申诉与紧急转学指南：
+
+[GPA太低被退学怎么办？2026北美华裔F-1留学生申诉+紧急转学完整自救指南](/posts/gpa-dismissal-appeal-transfer-guide/)
