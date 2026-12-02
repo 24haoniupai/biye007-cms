@@ -60,18 +60,16 @@ draft: false
 * 中留服认证（教留服认证）、留信认证、海牙认证与海外学历学位认证材料梳理
 * 回国求职落户咨询
 
-## 联系方式
+## 联系我们
 
-详情沟通欢迎联系：
+如果你正在面临GPA危机、学术退学或紧急转学问题，欢迎直接联系：
 
-* **Telegram**：Kaowang007（备用）
-* **Email**：hot0001@yeah.net
+* **微信**：caoffer
+* **Email**：[hot0001@yeah.net](mailto:hot0001@yeah.net)
 
-希望我的经历能给你一点力量。
+我们提供真实案例经验分享与实操指导，帮助你尽快止损、重启学业。
 
-
-
-
+![留学认证通官方微信 caoffer 联系二维码](https://www.biye007.abrdns.com/assets/contact-qr-1.jpg)
 
 ### 相关阅读
 
