@@ -64,22 +64,12 @@ draft: false
 
 如果你正在面临GPA危机、学术退学或紧急转学问题，欢迎直接联系：
 
-* **微信**
-
-  ：caoffer
-* **Email**
-
-  ：
-
-  [hot0001@yeah.net](mailto:hot0001@yeah.net)
-
-
+* **微信**：caoffer
+* **Email**：[hot0001@yeah.net](mailto:hot0001@yeah.net)
 
 我们提供真实案例经验分享与实操指导，帮助你尽快止损、重启学业。
 
 ![留学认证通官方微信 caoffer 联系二维码](https://www.biye007.abrdns.com/assets/contact-qr-1.jpg)
-
-
 
 ### 相关阅读
 
