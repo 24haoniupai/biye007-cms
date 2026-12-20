@@ -13,7 +13,7 @@ pubDate: 2026-11-18
 coverImage: /assets/cover-gpa-dismissal.png
 coverImageAlt: 北美F-1留学生GPA过低、学术退学申诉与紧急转学指南封面图
 heroImage: /assets/gpa-dismissal-banner.png
-seoTitle: 北美本科留学生无法毕业后的学历认证与学历提升解决方案横幅图
+seoTitle: GPA太低被退学怎么办？2026北美F-1留学生申诉与紧急转学指南 | 留学认证通
 seoDescription: GPA太低面临北美大学学术退学？了解申诉流程、证据材料、紧急转学及社区学院选择，以及F-1学生身份维护要点，梳理留学生后续应对路径。
 author: www.biye007.abrdns.com
 featured: false
