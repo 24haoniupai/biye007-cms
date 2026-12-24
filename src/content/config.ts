@@ -39,6 +39,7 @@ const pages = defineCollection({
   schema: z.object({
     // 基础信息
     title: z.string(),
+    description: z.string().optional(),
     pageTitle: z.string().optional(),
     wechat: z.string().optional(),
     email: z.string().optional(),
@@ -83,4 +84,3 @@ const pages = defineCollection({
 });
 
 export const collections = { posts, pages };
-
