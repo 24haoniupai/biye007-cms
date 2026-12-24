@@ -20,6 +20,8 @@ draft: false
 ---
 
 
+![](/assets/cover-gpa-dismissal.png)
+
 对于在美国大学就读的中国留学生来说，GPA 不达标可能带来一系列学业问题。当学校发来 Academic Warning 或 Academic Probation（学术留校察看）通知时，很多学生会担心：是不是马上就要被退学？还能不能继续选课？下一学期需要达到多少 GPA？如果我是 F-1 国际学生，会不会影响 SEVIS 和在美身份？
 
 事实上，Academic Probation 并不等于立即退学，也不意味着 F-1 身份自动失效。但如果学生没有及时处理，学术状态可能进一步恶化，最终发展为 Academic Suspension 或 Academic Dismissal。
@@ -361,8 +363,6 @@ Academic Probation 本身不等于 F-1 身份自动失效。但如果学生因�
 
 如果你目前正在经历 GPA 不达标、Academic Probation、Academic Suspension 或 Academic Dismissal，可以先整理学校处分通知、成绩单和相关邮件，再根据自己的具体情况分析下一步处理方向。
 
-
-
 ## 联系我们
 
 如果你正在面临GPA危机、学术退学或紧急转学问题，欢迎直接联系：
@@ -383,7 +383,5 @@ Academic Probation 本身不等于 F-1 身份自动失效。但如果学生因�
 如果你正在经历 GPA 过低、学术警告或学校退学等问题，可以参考这份北美 F-1 留学生申诉与紧急转学指南：
 
 [GPA太低被退学怎么办？2026北美华裔F-1留学生申诉+紧急转学完整自救指南](https://www.biye007.abrdns.com/posts/gpa-dismissal-appeal-transfer-guide/)
-
-
 
 **留学认证通（biye007）关注美国、加拿大留学生学业困难、毕业困难、申诉与后续学历规划问题。具体处理方案应根据学校规定、学生实际学业记录和适用政策进行判断。**
