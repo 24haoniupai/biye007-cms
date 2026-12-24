@@ -15,7 +15,7 @@ seoTitle: 美国大学 Academic Probation 怎么办？GPA 恢复与解除学术�
 seoDescription: 美国留学生收到 Academic Probation 通知怎么办？本文介绍美国大学学术警告、GPA 恢复要求、申诉流程，以及
   F-1 学生需要注意的 SEVIS 身份问题。
 author: biye007
-featured: false
+featured: true
 draft: true
 ---
 
