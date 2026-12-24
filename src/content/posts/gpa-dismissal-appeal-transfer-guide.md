@@ -36,6 +36,16 @@ draft: false
 
 > **关键提醒**：收到处分信后，**立即查看申诉截止日期**（通常只有5-15个工作日，甚至更短）。同时尽快联系学校 International Student Services Office (ISSO/ISO)，告知对F-1签证的影响，很多学校会为国际学生提供expedited（加快）处理。
 
+
+
+如果你目前还没有被学校正式退学，只是收到了 Academic Warning 或 Academic Probation（学术警告或留校察看）通知，建议尽早了解学校的 GPA 恢复要求和学术状态解除条件。
+
+可以进一步阅读我们的专题文章：
+
+[美国大学 Academic Probation 是什么？GPA 不达标后如何解除学术警告？](https://www.biye007.abrdns.com/posts/us-academic-probation-gpa-recovery-guide/)
+
+
+
 ## 第一步：立即申诉（Appeal）——争取留校的最低成本方式
 
 申诉是大多数学生挽救学业的第一选择。学校允许你解释“情有可原的情况”（extenuating circumstances），并展示改进计划。
@@ -98,10 +108,6 @@ draft: false
 * **Email**：hot0001@yeah.net
 
 我们提供真实案例经验分享与实操指导，帮助你尽快止损、重启学业。
-
-
-
-
 
 ### 相关阅读
 
