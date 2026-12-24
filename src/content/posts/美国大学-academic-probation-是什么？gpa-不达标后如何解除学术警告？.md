@@ -325,8 +325,6 @@ F-1 学生通常需要满足全日制学习要求。
 
 \[GPA 太低被退学怎么办？2026 北美华裔 F-1 留学生申诉与紧急转学完整自救指南](https://www.biye007.abrdns.com/posts/gpa-dismissal-appeal-transfer-guide/)
 
-
-
 ## 九、美国大学 Academic Probation 常见问题
 
 ### Q1：Academic Probation 是不是意味着马上被开除？
@@ -362,5 +360,30 @@ Academic Probation 本身不等于 F-1 身份自动失效。但如果学生因�
 真正需要避免的是：收到学校通知后不采取行动，错过申诉期限，或者因为不了解规定而擅自退课、停学，导致原本可以处理的学业问题进一步扩大。
 
 如果你目前正在经历 GPA 不达标、Academic Probation、Academic Suspension 或 Academic Dismissal，可以先整理学校处分通知、成绩单和相关邮件，再根据自己的具体情况分析下一步处理方向。
+
+
+
+## 联系我们
+
+如果你正在面临GPA危机、学术退学或紧急转学问题，欢迎直接联系：
+
+* **微信**：caoffer
+* **Email**：hot0001@yeah.net
+
+我们提供真实案例经验分享与实操指导，帮助你尽快止损、重启学业。
+
+![](/assets/contact-qr-1.jpg)
+
+### 相关阅读
+
+如果你正面临北美本科无法毕业、学业中断或海外学历认证等问题，可以继续阅读这篇真实经验分享：
+
+[我是如何从北美留学无法毕业的困境走出来的？北美本科肄业与海外学历认证经验分享](https://www.biye007.abrdns.com/posts/north-america-undergraduate-dropout-credential-experience/)
+
+如果你正在经历 GPA 过低、学术警告或学校退学等问题，可以参考这份北美 F-1 留学生申诉与紧急转学指南：
+
+[GPA太低被退学怎么办？2026北美华裔F-1留学生申诉+紧急转学完整自救指南](https://www.biye007.abrdns.com/posts/gpa-dismissal-appeal-transfer-guide/)
+
+
 
 **留学认证通（biye007）关注美国、加拿大留学生学业困难、毕业困难、申诉与后续学历规划问题。具体处理方案应根据学校规定、学生实际学业记录和适用政策进行判断。**
