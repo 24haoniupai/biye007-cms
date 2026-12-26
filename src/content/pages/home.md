@@ -4,7 +4,7 @@ pageTitle: 留学认证通 — 北美及英澳学历认证与留学疑难解困
 description: "留学认证通专注北美、英国、澳大利亚留学生学业困难、GPA过低、学术退学申诉、紧急转学、学历认证与学历提升，提供留学疑难分析及解决方案。"
 wechat: caoffer
 email: hot0001@yeah.net
-coverImage: /assets/cover-home.jpg
+coverImage: /assets/homepage-poster.png
 coverImageAlt: 留学认证通：北美、英国、澳大利亚留学学历认证与学历提升服务
 heroImage: /assets/hero-bg.png
 heroImageAlt: 美国本科留学生未能毕业的解决方案、学历提升与留学规划服务

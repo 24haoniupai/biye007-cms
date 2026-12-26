@@ -1,4 +1,3 @@
-
 :root {
   --color-text: #37352f;
   --color-text-light: #787774;
@@ -272,11 +271,15 @@ img {
   padding-bottom: 2rem;
 }
 
+/* 首页海报：保持原始比例，完整显示 */
 .homepage-redesign .page-cover {
-  height: 34vh;
-  min-height: 220px;
-  max-height: 340px;
-  object-position: center 50%;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+  display: block;
 }
 
 .homepage-redesign .page-header {
@@ -384,10 +387,14 @@ img {
   border-radius: 8px;
 }
 
+/* 首页手机端适配 */
 @media (max-width: 640px) {
   .homepage-redesign .page-cover {
-    min-height: 180px;
-    height: 25vh;
+    width: 100%;
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    object-fit: contain;
   }
 
   .homepage-redesign .page-header {
