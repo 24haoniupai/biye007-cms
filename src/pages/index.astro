@@ -72,69 +72,73 @@ const orderedImages = selectedOrder
 ---
 
 <BaseLayout title={data.title} description={data.description}>
-  {data.showCoverImage && data.coverImage && (
-    <img
-      class="page-cover"
-      src={data.coverImage}
-      alt={data.coverImageAlt || '留学认证通 - 北美及英澳学历认证与学历提升服务封面'}
-    />
-  )}
+  <div class="homepage-redesign">
 
-  <header class="page-header">
-    <div class="page-icon">🌎</div>
-    <h1 class="page-title">{data.pageTitle}</h1>
-  </header>
-
-  <main class="page-body">
-    {data.showContact && (
-      <div class="contact-box">
-        {data.wechat && <h2>微信：{data.wechat}</h2>}
-        {data.email && (
-          <p><strong>Email Us：{data.email}</strong>（备用联系方式）</p>
-        )}
-      </div>
+    {data.showCoverImage && data.coverImage && (
+      <img
+        class="page-cover"
+        src={data.coverImage}
+        alt={data.coverImageAlt || '留学认证通 - 北美及英澳学历认证与学历提升服务封面'}
+      />
     )}
 
-    {orderedImages
-      .filter((item) => item.key !== 'cover' && item.key !== 'qr')
-      .map((item) => (
+    <header class="page-header">
+      <div class="page-icon">🌎</div>
+      <h1 class="page-title">{data.pageTitle}</h1>
+    </header>
+
+    <main class="page-body">
+      {data.showContact && (
+        <div class="contact-box">
+          {data.wechat && <h2>微信：{data.wechat}</h2>}
+          {data.email && (
+            <p><strong>Email Us：{data.email}</strong>（备用联系方式）</p>
+          )}
+        </div>
+      )}
+
+      {orderedImages
+        .filter((item) => item.key !== 'cover' && item.key !== 'qr')
+        .map((item) => (
+          <figure>
+            <img
+              src={item.image}
+              alt={item.alt}
+              style="width: 100%; border-radius: 8px;"
+            />
+          </figure>
+        ))}
+
+      {data.showPostList && (
+        <>
+          <h2>{data.sectionHeading || '留学自救与学历认证指南'}</h2>
+
+          <ul class="post-list">
+            {posts.map((post) => (
+              <li>
+                <a href={'/posts/' + post.slug + '/'}>{post.data.title}</a>
+                {post.data.description && (
+                  <p class="post-meta">{post.data.description}</p>
+                )}
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+
+      {data.showQrImage && data.qrImage && (
         <figure>
           <img
-            src={item.image}
-            alt={item.alt}
-            style="width: 100%; border-radius: 8px;"
+            src={data.qrImage}
+            alt={data.qrImageAlt || data.qrImageDescription || '金题榜留学认证通官方微信二维码 caoffer'}
+            style="width: 100%; max-width: 400px; margin: 2rem auto; border-radius: 8px;"
           />
         </figure>
-      ))}
+      )}
 
-    {data.showPostList && (
-      <>
-        <h2>{data.sectionHeading || '留学自救与学历认证指南'}</h2>
+      {data.showBody && <Content />}
+    </main>
 
-        <ul class="post-list">
-          {posts.map((post) => (
-            <li>
-              <a href={'/posts/' + post.slug + '/'}>{post.data.title}</a>
-              {post.data.description && (
-                <p class="post-meta">{post.data.description}</p>
-              )}
-            </li>
-          ))}
-        </ul>
-      </>
-    )}
-
-    {data.showQrImage && data.qrImage && (
-      <figure>
-        <img
-          src={data.qrImage}
-          alt={data.qrImageAlt || data.qrImageDescription || '金题榜名留学认证通官方微信二维码 caoffer'}
-          style="width: 100%; max-width: 400px; margin: 2rem auto; border-radius: 8px;"
-        />
-      </figure>
-    )}
-
-    {data.showBody && <Content />}
-  </main>
+  </div>
 </BaseLayout>
 
