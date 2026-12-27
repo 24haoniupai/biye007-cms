@@ -283,17 +283,18 @@ img {
   display: block;
 }
 
-/* 首页标题：Logo 与完整标题强制单行排列 */
+/* 首页标题：Logo 与完整标题单行并整体居中 */
 .homepage-redesign .page-header {
   display: flex;
   flex-direction: row;
   align-items: center;
+  justify-content: center;
   gap: 1rem;
   background: #17385c;
   color: #ffffff;
   max-width: 100%;
   padding: 2rem 2.5rem;
-  margin-top: 0;
+  margin: 0;
   border-bottom: 4px solid #c6a66b;
   white-space: nowrap;
   overflow: hidden;
@@ -307,7 +308,7 @@ img {
 }
 
 .homepage-redesign .page-title {
-  flex: 0 1 auto;
+  flex: 0 0 auto;
   min-width: 0;
   white-space: nowrap;
   color: #ffffff;
@@ -401,7 +402,7 @@ img {
   border-radius: 8px;
 }
 
-/* 首页手机端适配：Logo 和标题保持单行 */
+/* 首页手机端适配：Logo 和标题保持单行并居中 */
 @media (max-width: 640px) {
   .homepage-redesign .page-cover {
     width: 100%;
@@ -414,6 +415,7 @@ img {
   .homepage-redesign .page-header {
     flex-direction: row;
     align-items: center;
+    justify-content: center;
     gap: 0.5rem;
     padding: 1.25rem 0.75rem;
   }
@@ -425,7 +427,7 @@ img {
   }
 
   .homepage-redesign .page-title {
-    flex: 1 1 auto;
+    flex: 0 0 auto;
     min-width: 0;
     font-size: clamp(0.65rem, 3.2vw, 1.15rem);
     line-height: 1.25;
