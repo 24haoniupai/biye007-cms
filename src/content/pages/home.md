@@ -1,7 +1,6 @@
 ---
 title: 留学认证通｜北美英国澳洲留学生毕业困难、学历认证与学历提升解决方案
 pageTitle: 留学认证通 — 北美及英澳学历认证与留学疑难解困
-description: "留学认证通专注北美、英国、澳大利亚留学生学业困难、GPA过低、学术退学申诉、紧急转学、学历认证与学历提升，提供留学疑难分析及解决方案。"
 wechat: caoffer
 email: hot0001@yeah.net
 coverImage: /assets/homepage-poster.png
@@ -19,15 +18,16 @@ qrImageAlt: 留学认证通官方微信 caoffer 联系二维码
 imageOrder: cover-hero-service1-service2-service3-qr
 showContact: false
 showCoverImage: true
-showHeroImage: true
-showServiceImage1: true
-showServiceImage2: true
-showServiceImage3: true
+showHeroImage: false
+showServiceImage1: false
+showServiceImage2: false
+showServiceImage3: false
 showPostList: true
-showQrImage: true
 showBody: true
 sectionHeading: 留学自救与学历认证指南（真实案例与实操攻略）
 qrImageDescription: 留学认证通官方微信二维码，微信号 caoffer，欢迎扫码咨询北美、英国及澳大利亚留学毕业困难、学历认证与学历提升相关问题。
+description: 留学认证通专注北美、英国、澳大利亚留学生学业困难、GPA过低、学术退学申诉、紧急转学、学历认证与学历提升，提供留学疑难分析及解决方案。
+showQrImage: true
 ---
 ## 留学遇到困难，不代表学业就此结束
 
